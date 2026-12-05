@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Dhruv Chavda — IT graduate, web designer and aspiring software professional.">
+<title>Dhruv Chavda | IT Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--text:#edf3ff;--muted:#a8b5cc;--accent:#72f0d1;--accent2:#8d9bff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-2;background:radial-gradient(circle at 18% 20%,rgba(114,240,209,.14),transparent 28%),radial-gradient(circle at 85% 12%,rgba(141,155,255,.18),transparent 30%),radial-gradient(circle at 60% 90%,rgba(114,240,209,.08),transparent 30%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(2%,-2%,0) scale(1.04)}}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(114,240,209,0)}}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(8,13,24,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}.links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--accent)}
+.hero{min-height:calc(92vh - 72px);display:grid;align-items:center;padding:90px 0 70px}.eyebrow{color:var(--accent);font-size:.82rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(3rem,8vw,6.6rem);line-height:.98;letter-spacing:-.065em;margin:18px 0}.hero h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:690px;color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem)}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border:1px solid var(--line);border-radius:999px;font-weight:700;transition:.25s}.btn.primary{background:var(--accent);color:#061018;border-color:var(--accent)}.btn:hover{transform:translateY(-3px);border-color:var(--accent)}.meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:42px;color:var(--muted);font-size:.92rem}.meta b{color:var(--text);font-weight:600}
+section{padding:82px 0}.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.kicker{color:var(--accent);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:800}.section-top h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.04em;margin:5px 0 0}.sub{color:var(--muted);max-width:470px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:22px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(114,240,209,.45)}.card h3{margin:0 0 6px;font-size:1.15rem}.card p{color:var(--muted);margin:8px 0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{font-size:.82rem;color:#d9e5f7;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.035)}
+.timeline{display:grid;gap:16px}.role{display:grid;grid-template-columns:190px 1fr;gap:24px}.date{color:var(--accent);font-size:.9rem;font-weight:700}.role .card{padding:23px}.company{color:var(--accent);font-weight:700}.role ul{padding-left:18px;color:var(--muted);margin-bottom:0}.role li{margin:7px 0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skillbox h3{font-size:1rem;margin:0 0 12px}.skillbox p{color:var(--muted);margin:0}
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.eduitem{border-left:3px solid var(--accent);padding:4px 0 4px 17px}.eduitem small{color:var(--muted)}
+.contact{background:linear-gradient(130deg,rgba(114,240,209,.12),rgba(141,155,255,.12));border:1px solid var(--line);border-radius:28px;padding:clamp(25px,5vw,50px);display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:8px 0}.contact p{color:var(--muted);margin:0}.contactlinks{display:grid;gap:12px;min-width:245px}.contactlinks a{border-bottom:1px solid var(--line);padding:8px 0}.contactlinks a:hover{color:var(--accent)}
+footer{padding:28px 0;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line);margin-top:80px}.reveal{animation:rise .8s both}.muted{color:var(--muted)}
+@media(max-width:720px){.links{gap:13px;font-size:.78rem}.navin{height:64px}.hero{min-height:80vh;padding:65px 0}.grid,.edu,.skills{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:8px}.contact{display:block}.contactlinks{margin-top:25px}.section-top{display:block}.sub{margin-top:10px}}@media(max-width:430px){.wrap{width:calc(100% - 28px)}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero h1{font-size:3.3rem}}
+
+.hero-layout{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:42px}
+.hero-copy{animation:heroIn 1s cubic-bezier(.2,.8,.2,1) both}
+.portrait-wrap{position:relative;justify-self:center;width:min(100%,390px);animation:portraitIn 1.15s .12s cubic-bezier(.2,.8,.2,1) both}
+.portrait-wrap:before{content:"";position:absolute;inset:8% -7%;border:1px solid rgba(114,240,209,.6);border-radius:48% 48% 30% 30%;box-shadow:0 0 45px rgba(114,240,209,.14);animation:halo 5s ease-in-out infinite;z-index:0}
+.portrait-wrap:after{content:"";position:absolute;width:78px;height:78px;border:1px solid rgba(141,155,255,.5);border-radius:50%;right:-18px;top:12%;animation:float 6s ease-in-out infinite;z-index:0}
+.portrait{display:block;position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center center;border-radius:46% 46% 22px 22px;border:1px solid rgba(255,255,255,.16);box-shadow:0 25px 75px rgba(0,0,0,.42);mask-image:linear-gradient(to bottom,#000 84%,transparent 100%)}
+@keyframes heroIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes portraitIn{from{opacity:0;transform:translateY(35px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes halo{50%{transform:scale(1.035);opacity:.6}}
+@keyframes float{50%{transform:translateY(-16px)}}
+@media(max-width:720px){.hero-layout{grid-template-columns:1fr;gap:34px}.hero-copy{order:1}.portrait-wrap{order:0;width:min(72%,280px);margin:0 auto}.hero{padding-top:48px}.portrait-wrap:after{right:-14px;width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* motion */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:20}
+#bgfx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+section{scroll-margin-top:50px}
+.links a{position:relative}.links a:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--accent);transform:scaleX(0);transition:.25s}.links a:hover:after,.links a.active:after{transform:scaleX(1)}.links a.active{color:var(--accent)}
+.typed{color:var(--text);font-weight:700;font-size:1.2rem;min-height:1.6em;margin:0 0 8px}.typed:after{content:"|";color:var(--accent);margin-left:2px;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.hero h1 span{background-image:linear-gradient(100deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;animation:shine 6s linear infinite}@keyframes shine{to{background-position:200% center}}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;white-space:nowrap}.track{display:inline-flex;animation:slide 28s linear infinite}.track span{padding:0 22px;color:var(--muted);font-weight:700}.track span:after{content:"✦";color:var(--accent);margin-left:44px}@keyframes slide{to{transform:translateX(-50%)}}
+.js .fx{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1),border-color .25s}.js .fx.in{opacity:1;transform:none}.js .card.fx.in:hover{transform:translateY(-5px)}
+.card{position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(114,240,209,.12),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}.card:hover:before{opacity:1}
+.tag{transition:.2s}.tag:hover{border-color:var(--accent);transform:translateY(-2px)}
+/* project mockup */
+.project{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:38px;align-items:center;padding:clamp(20px,4vw,38px);border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(223,255,0,.07),rgba(255,255,255,.025) 45%,rgba(0,229,255,.07))}
+.stage{perspective:1100px;display:grid;justify-items:center;gap:20px}
+.phone{position:relative;width:min(270px,78vw);padding:10px;border-radius:42px;background:linear-gradient(160deg,#3a4256,#0b0e15 40%,#222838);box-shadow:0 35px 70px rgba(0,0,0,.55),0 0 60px rgba(223,255,0,.1);transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .2s ease-out}
+.phone:before{content:"";position:absolute;z-index:3;top:20px;left:50%;width:11px;height:11px;margin-left:-5px;border-radius:50%;background:#000;box-shadow:0 0 0 1px #2a2f3c}
+.screen{position:relative;aspect-ratio:1080/2376;border-radius:32px;overflow:hidden;background:#131217}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:translateX(26px) scale(1.03);transition:opacity .5s,transform .5s}.screen img.on{opacity:1;transform:none}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.tabs button{font:inherit;font-size:.82rem;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer;transition:.25s}.tabs button[aria-pressed="true"]{background:#dfff00;border-color:#dfff00;color:#0b0e05;font-weight:700}
+.caption{min-height:3.4em;margin:0;text-align:center;color:var(--muted);font-size:.9rem;max-width:300px}
+.project h3.title{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;margin:8px 0 12px}.project p{color:var(--muted)}
+.features{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.features li{padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035);font-size:.9rem;transition:.25s}.features li:hover{border-color:#dfff00;transform:translateX(4px)}
+/* form */
+.contact{align-items:flex-start}.contact>div{flex:1;min-width:0}
+.form{display:grid;gap:13px}.form label{display:grid;gap:5px;font-size:.85rem;font-weight:600}.form input,.form textarea{width:100%;font:inherit;font-size:1rem;color:var(--text);background:rgba(8,13,24,.7);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:.25s}.form input:focus,.form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(114,240,209,.18)}.form textarea{resize:vertical;min-height:120px}
+.form button{font:inherit;cursor:pointer;justify-self:start}.form button:disabled{opacity:.6;cursor:wait}.status{margin:0;min-height:1.6em;font-size:.9rem}.status.ok{color:var(--accent)!important}.status.err{color:#ff9b9b!important}.hp{position:absolute;left:-9999px}
+.contactlinks{margin-top:28px;overflow-wrap:anywhere}
+@media(max-width:860px){.project{grid-template-columns:1fr}.contact{display:block}.form{margin-top:28px}}
+@media(max-width:480px){.features{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.track{animation:none!important}.js .fx{opacity:1;transform:none;transition:none}#bgfx{display:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<div class="progress" aria-hidden="true"></div>
+<canvas id="bgfx" aria-hidden="true"></canvas>
+<nav><div class="wrap navin"><a class="brand" href="#home">DH<span>.</span></a><div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<header class="wrap hero" id="home">
+  <div class="hero-layout">
+    <div class="hero-copy">
+      <div class="eyebrow">IT Graduate · Android Developer · Web Designer</div>
+      <h1>Hi, I'm<br><span>Dhruv Chavda.</span></h1>
+      <p class="typed" id="typed">Android Developer</p>
+      <p class="lead">I’m an M.Sc. IT student interested in Android development, software testing and building useful, user-friendly digital experiences.</p>
+      <div class="actions"><a class="btn primary" href="#projects">View my projects ↗</a><a class="btn" href="#contact">Let's connect</a></div>
+      <div class="meta"><span>📍 <b>Gujarat, India</b></span><span>🎓 <b>M.Sc. IT — Pursuing</b></span><span>🌐 <b>Open to IT opportunities</b></span></div>
+    </div>
+    <div class="portrait-wrap"><img class="portrait" src="dhruv-portrait.png" alt="Portrait of Dhruv Chavda wearing a navy blazer and black glasses" fetchpriority="high" decoding="async"></div>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Android Development</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>JavaScript</span><span>UI/UX Design</span><span>Figma</span><span>Canva</span><span>SQL</span><span>Software Testing</span><span>Android Development</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>JavaScript</span><span>UI/UX Design</span><span>Figma</span><span>Canva</span><span>SQL</span><span>Software Testing</span></div></div>
+<section id="about"><div class="wrap">
+  <div class="section-top"><div><div class="kicker">01 / About</div><h2>Curious by nature.<br>Driven by technology.</h2></div><p class="sub">A practical mix of front-end design, UI/UX thinking and hands-on operational experience.</p></div>
+  <div class="grid"><article class="card"><h3>What I bring</h3><p>Experience designing responsive web pages with HTML5, CSS3 and Bootstrap, creating UI/UX wireframes and prototypes in Figma, and collaborating with engineers to bring designs to life.</p></article><article class="card"><h3>What I'm looking for</h3><p>Entry-level opportunities across software development, application development, web/front-end development, software testing and other IT roles where I can learn, contribute and grow.</p></article></div>
+</div></section>
+<section id="experience"><div class="wrap">
+  <div class="section-top"><div><div class="kicker">02 / Experience</div><h2>Where I've worked.</h2></div><p class="sub">Professional experience across web design and fast-paced operations.</p></div>
+  <div class="timeline">
+    <div class="role"><div class="date">6 months</div><article class="card"><h3>Web Designer</h3><div class="company">Print Electronics Pvt. Ltd.</div><ul><li>Designed modern, cross-browser responsive web pages using semantic HTML5, CSS3 layouts and Bootstrap.</li><li>Created high-fidelity UI/UX wireframes, interactive component workflows and prototypes in Figma.</li><li>Improved usability, layout typography and corporate design consistency.</li><li>Collaborated with engineers to align implementation with pixel-accurate mockups.</li></ul></article></div>
+    <div class="role"><div class="date">7 months</div><article class="card"><h3>Assistant Store Manager</h3><div class="company">Swiggy Instamart</div><ul><li>Managed store assets, real-time inventory tracking and demand planning.</li><li>Supervised floor teams and coordinated multi-shift operations.</li><li>Maintained item-accuracy and quality checks to support fast order fulfilment.</li><li>Worked to improve operational efficiency and customer satisfaction.</li></ul></article></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-top"><div><div class="kicker">03 / Projects</div><h2>Things I've built.</h2></div><p class="sub">A practical Android application focused on everyday fitness and nutrition tracking.</p></div>
+  <article class="project fx">
+    <div class="stage">
+      <div class="phone"><div class="screen"><img src="assets/fitvision-splash.webp" alt="FitVision app logo splash screen" width="540" height="1188" loading="lazy"><img src="assets/fitvision-welcome.webp" alt="FitVision welcome screen, AI powered fitness" width="540" height="1188" loading="lazy"><img src="assets/fitvision-dashboard.webp" alt="FitVision dashboard with calories, steps, BMI and water intake" width="540" height="1188" loading="lazy" class="on"><img src="assets/fitvision-profile.webp" alt="FitVision profile screen with height, weight and goals" width="540" height="1188" loading="lazy"></div></div>
+      <div class="tabs" role="group" aria-label="App screens"><button type="button" aria-pressed="false" data-cap="Splash screen: Track. Analyze. Transform.">Logo</button><button type="button" aria-pressed="false" data-cap="Welcome screen with the app identity.">Welcome</button><button type="button" aria-pressed="true" data-cap="Daily calories, steps, BMI and water intake at a glance.">Dashboard</button><button type="button" aria-pressed="false" data-cap="Body stats, target weight and fitness preferences.">Profile</button></div>
+      <p class="caption">Daily calories, steps, BMI and water intake at a glance.</p>
+    </div>
+    <div>
+      <div class="kicker">Featured Android Project</div>
+      <h3 class="title">FitVision – Fitness &amp; Nutrition Tracking App</h3>
+      <p>An Android application designed to help users manage their fitness journey through workout tracking, nutrition management, BMI calculation, water intake monitoring and personalized fitness goals.</p>
+      <ul class="features">
+        <li>🔐 Secure registration and login</li><li>⚖️ BMI calculation</li><li>🏋️ Workout and diet management</li><li>💧 Daily water and step tracking</li><li>🔥 Calorie and protein monitoring</li><li>🎯 Profile and goal management</li>
+      </ul>
+      <div class="tagrow"><span class="tag">Android Development</span><span class="tag">Mobile App</span><span class="tag">Fitness &amp; Nutrition</span></div>
+    </div>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-top"><div><div class="kicker">04 / Skills</div><h2>My toolkit.</h2></div><p class="sub">Technologies and strengths listed in my current resume.</p></div>
+  <div class="skills">
+    <article class="card skillbox"><h3>Web & Front-End</h3><div class="tagrow"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">JavaScript (Basic)</span><span class="tag">Responsive Design</span><span class="tag">Front-End Development</span></div></article>
+    <article class="card skillbox"><h3>Development & Design</h3><div class="tagrow"><span class="tag">OOP</span><span class="tag">SQL</span><span class="tag">Android Development</span><span class="tag">Figma</span><span class="tag">Canva</span><span class="tag">UI/UX Design</span></div></article>
+    <article class="card skillbox"><h3>Professional Strengths</h3><div class="tagrow"><span class="tag">Communication</span><span class="tag">Leadership</span><span class="tag">Teamwork</span><span class="tag">Quick Learner</span></div></article>
+  </div>
+</div></section>
+<section id="education"><div class="wrap">
+  <div class="section-top"><div><div class="kicker">05 / Education</div><h2>Learning in progress.</h2></div></div>
+  <div class="edu">
+    <div class="eduitem"><b>M.Sc. Information Technology</b><br><small>Currently pursuing</small></div>
+    <div class="eduitem"><b>B.Sc. Information Technology</b><br><small>Graduated — 2024</small></div>
+    <div class="eduitem"><b>12th Science (Maths)</b><br><small>GSEB — 2021</small></div>
+    <div class="eduitem"><b>10th High School</b><br><small>GSEB — 2019</small></div>
+  </div>
+  <div class="grid" style="margin-top:24px"><article class="card"><h3>Certification</h3><p>Google UX Design — Professional Certificate</p></article><article class="card"><h3>Languages</h3><p>English · Hindi · Gujarati</p></article></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact fx">
+  <div><div class="kicker">06 / Let's Connect</div><h2>Let's connect.</h2><p>Have an opportunity or idea in mind? Send me your details and I'd be glad to hear from you.</p>
+    <div class="contactlinks"><a href="mailto:dhruvrajchavda2910@gmail.com">✉ dhruvrajchavda2910@gmail.com</a><a href="tel:+916354553003">☎ +91 63545 53003</a><span class="muted">📍 Gujarat, India</span></div></div>
+  <div><form class="form" id="connect" action="https://formsubmit.co/dhruvrajchavda2910@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New connect request from portfolio">
+    <input type="hidden" name="_template" value="table">
+    <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Name<input name="name" required maxlength="80" autocomplete="name" placeholder="Your name"></label>
+    <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></label>
+    <label>Phone (optional)<input type="tel" name="phone" maxlength="20" autocomplete="tel" placeholder="+91 ..."></label>
+    <label>Message<textarea name="message" required maxlength="2000" placeholder="How can we work together?"></textarea></label>
+    <button class="btn primary" type="submit">Send message ↗</button>
+    <p class="status" role="status" aria-live="polite"></p>
+  </form></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Dhruv Chavda · Built with curiosity and code.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// scroll reveal
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{setTimeout(()=>e.target.classList.add('in'),i*110);io.unobserve(e.target)}),{threshold:.08});
+$$('section .section-top, section .card, .role .date, .eduitem, .project, .contact').forEach(el=>{el.classList.add('fx');io.observe(el)});
+
+// progress bar and active nav link
+const bar=$('.progress'),links=$$('.links a');
+function onScroll(){const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  let cur='';$$('main section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
+  if(max-scrollY<4)cur='contact';
+  links.forEach(a=>a.classList.toggle('active',a.hash==='#'+cur))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// card spotlight
+$$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+
+// phone mockup: tabs, auto slide, 3D tilt
+const shots=$$('.screen img'),tabs=$$('.tabs button'),cap=$('.caption'),stage=$('.stage'),phone=$('.phone');
+let at=2,paused=false,visible=false;
+function show(i){at=i;shots.forEach((s,n)=>s.classList.toggle('on',n===i));tabs.forEach((t,n)=>t.setAttribute('aria-pressed',n===i));cap.textContent=tabs[i].dataset.cap}
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{paused=true;show(i)}));
+phone.addEventListener('click',()=>{paused=true;show((at+1)%shots.length)});
+new IntersectionObserver(es=>visible=es[0].isIntersecting).observe(stage);
+if(!calm){setInterval(()=>{if(visible&&!paused)show((at+1)%shots.length)},3200);
+  stage.addEventListener('pointermove',e=>{const r=phone.getBoundingClientRect();const c=v=>Math.max(-1,Math.min(1,v));
+    phone.style.setProperty('--ry',c((e.clientX-r.left)/r.width*2-1)*10+'deg');phone.style.setProperty('--rx',c((e.clientY-r.top)/r.height*2-1)*-7+'deg')});
+  stage.addEventListener('pointerleave',()=>{phone.style.setProperty('--ry','0deg');phone.style.setProperty('--rx','0deg')})}
+
+// typing effect
+if(!calm){const words=['Android Developer','Web Designer','UI/UX Enthusiast','Software Testing Learner'],el=$('#typed');let w=0,n=words[0].length,del=true;
+  (function type(){n+=del?-1:1;el.textContent=words[w].slice(0,n);let wait=del?40:80;
+    if(!del&&n===words[w].length){del=true;wait=1600}else if(del&&n===0){del=false;w=(w+1)%words.length;wait=300}setTimeout(type,wait)})()}
+
+// floating particle network
+if(!calm){const cv=$('#bgfx'),x=cv.getContext('2d');let W,H,P=[];
+  function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(70,W*H/18000|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+  let lastW=innerWidth;size();addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;size()}else{H=cv.height=innerHeight}});
+  (function draw(){x.clearRect(0,0,W,H);P.forEach((p,i)=>{p.x=(p.x+p.vx+W)%W;p.y=(p.y+p.vy+H)%H;x.fillStyle='rgba(114,240,209,.5)';x.fillRect(p.x,p.y,2,2);
+    for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(141,155,255,${.18*(1-d/120)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
+    requestAnimationFrame(draw)})()}
+
+// contact form -> email via FormSubmit
+const form=$('#connect'),status=form.querySelector('.status'),btn=form.querySelector('button');
+form.addEventListener('submit',async e=>{e.preventDefault();btn.disabled=true;status.className='status';status.textContent='Sending…';
+  try{const res=await fetch(form.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))});
+    const data=await res.json();if(!res.ok||String(data.success)!=='true')throw new Error(data.message);
+    form.reset();status.classList.add('ok');status.textContent="Thank you! Your message has been sent. I'll get back to you soon."}
+  catch(err){status.classList.add('err');status.textContent="Sorry, the message couldn't be sent. Please email me at dhruvrajchavda2910@gmail.com."}
+  finally{btn.disabled=false}});
+</script>
+</body></html>
